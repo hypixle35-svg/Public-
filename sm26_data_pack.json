@@ -1,0 +1,59 @@
+{
+	"PlayerData": [
+		{
+			"ID": 85260,
+			"Forename": "Kylian",
+			"Surname": "Mbappé",
+			"ClubID": 163
+		},
+		{
+			"ID": 79951,
+			"Forename": "Denzel",
+			"Surname": "Dumfries",
+			"ClubID": 163
+		},
+		{
+			"ID": 91084,
+			"Forename": "Ibrahima",
+			"Surname": "Konaté",
+			"ClubID": 163
+		},
+		{
+			"ID": 68182,
+			"Forename": "Bernardo",
+			"Surname": "Silva",
+			"ClubID": 163
+		},
+		{
+			"ID": 102524,
+			"Forename": "Marc",
+			"Surname": "Guèhi",
+			"ClubID": 47
+		}
+	],
+	"ClubData": [
+		{
+			"ID": 163,
+			"Name": "Real Madrid",
+			"ShortName": "RMA"
+		},
+		{
+			"ID": 217,
+			"Name": "FC Barcelona",
+			"ShortName": "BAR"
+		},
+		{
+			"ID": 68,
+			"Name": "Atlético Madrid",
+			"ShortName": "ATM"
+		},
+		{
+			"ID": 47,
+			"Name": "Manchester City",
+			"ShortName": "MCI"
+		}
+	],
+	"LeagueData": [],
+	"CupData": [],
+	"StadiumData": []
+}
